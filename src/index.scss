@@ -1,0 +1,29 @@
+:root {
+  --timeline-color-text: #42567a;
+  --timeline-color-primary: #3877ee;
+  --timeline-color-secondary: #ef5da8;
+  --border-color: #c7cdd9;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+@media (max-width: 375px) {
+  div.swiper-wrapper {
+    div.swiper-slide-next,
+    div.swiper-slide-prev {
+      opacity: 0.5;
+    }
+  }
+}
